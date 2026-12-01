@@ -295,7 +295,7 @@
     $('#citeDrawerText').textContent = c.text;
   }));
 
-  /* Belge Geliştirme */
+  /* Belge Düzenle */
   if ($('#belgeCanvas')) {
     let mode = 'uret';
     const applied = new Set();
@@ -321,7 +321,7 @@
     renderB();
   }
 
-  /* 2.5. OMURGA RADYAL KAYNAK AĞI (36 KAYNAK) */
+  /* 2.5. OMURGA RADYAL KAYNAK AĞI (39 KAYNAK) */
   const bbSvg = $('#backboneSvg');
   if (bbSvg) {
     const cx = 600, cy = 320, count = 42;
